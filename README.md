@@ -162,6 +162,12 @@ Outputs:
 
 ---
 
+## Data / Log Handling (Privacy)
+- `data/` 配下の画像・ROI関連データおよび `out/` 配下のログ/出力画像には、個人情報や個人を特定しうる情報が含まれる可能性があるため、Git にはアップロードしません。
+- そのため、本リポジトリでは `data/` と `out/` を `.gitignore` に追加して管理対象外としています。
+
+---
+
 ## Author
 - Name: Keitatsu Suzuki
 - Department: Information and Communication Engineering
